@@ -1,0 +1,5 @@
+[Unit]
+Description=Validate the first SDDM graphical login
+[Service]
+Type=oneshot
+ExecStart=/usr/local/libexec/frost-greeter-recover --guard

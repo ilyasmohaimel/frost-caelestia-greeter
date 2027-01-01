@@ -1,0 +1,8 @@
+[Unit]
+Description=Watch Caelestia appearance changes for the login screen
+[Path]
+PathChanged=/home/lookfrost/.local/state/caelestia/wallpaper/path.txt
+PathChanged=/home/lookfrost/.local/state/caelestia/scheme.json
+Unit=frost-greeter-assets.service
+[Install]
+WantedBy=default.target

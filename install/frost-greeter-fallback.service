@@ -1,0 +1,5 @@
+[Unit]
+Description=Restore previous login manager after failed SDDM validation
+[Service]
+Type=oneshot
+ExecStart=/usr/local/libexec/frost-greeter-recover

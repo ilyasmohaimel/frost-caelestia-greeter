@@ -1,0 +1,9 @@
+[Unit]
+Description=Check the first SDDM boot reached a desktop
+ConditionPathExists=/var/lib/frost-greeter/needs-validation
+[Timer]
+OnBootSec=20sec
+OnUnitActiveSec=15sec
+Unit=frost-greeter-guard.service
+[Install]
+WantedBy=timers.target

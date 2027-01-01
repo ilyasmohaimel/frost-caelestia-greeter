@@ -1,0 +1,19 @@
+[Unit]
+Description=Public system indicators for the login screen
+[Service]
+User=sddm
+Group=sddm
+RuntimeDirectory=frost-greeter-status
+RuntimeDirectoryMode=0755
+ExecStart=/usr/local/libexec/frost-greeter-status
+Restart=on-failure
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictAddressFamilies=AF_UNIX
+[Install]
+WantedBy=multi-user.target

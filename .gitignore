@@ -1,0 +1,5 @@
+/assets/
+/evidence/
+/vm/
+__pycache__/
+*.pyc

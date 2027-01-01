@@ -1,0 +1,5 @@
+[Unit]
+Description=Sync current Caelestia wallpaper and colours to the login screen
+[Service]
+Type=oneshot
+ExecStart=/home/lookfrost/.local/bin/frost-greeter-assets
